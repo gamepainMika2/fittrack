@@ -1,0 +1,13 @@
+{
+  "name": "fittrack",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "concurrently -n client,server -c cyan,yellow \"npm run dev --prefix client\" \"npm run dev --prefix server\"",
+    "build": "npm install --prefix client && npm run build --prefix client && node scripts/copy-build.js",
+    "start": "node server/index.js",
+    "install:all": "npm install --prefix client && npm install --prefix server && npm install"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

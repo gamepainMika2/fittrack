@@ -1,0 +1,11 @@
+node_modules/
+client/node_modules/
+server/node_modules/
+server/fittrack.db
+server/fittrack.db-shm
+server/fittrack.db-wal
+server/public/
+.env
+*.docx
+make_report.py
+make_ppt.py
